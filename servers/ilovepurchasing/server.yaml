@@ -1,0 +1,23 @@
+name: ilovepurchasing
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - inventory
+    - purchasing
+    - erp
+    - remote
+about:
+  title: Inventory Management - ILP
+  description: Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems.
+  icon: https://ilovepurchasing.com/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://api.ilovepurchasing.com/mcp
+oauth:
+  - provider: ilovepurchasing
+    secret: ilovepurchasing.personal_access_token
+    env: ILOVEPURCHASING_PERSONAL_ACCESS_TOKEN
